@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AURA - Visual Identity Studio</title>
+  <meta name="description" content="Cinematic branding and visual identity for premium brands." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Syne:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/HOMEMODELO 1.css" />
+</head>
+<body>
+  <div class="noise" aria-hidden="true"></div>
+
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader__inner">
+      <p class="loader__label">AURA</p>
+      <div class="loader__bar"><span class="loader__fill"></span></div>
+    </div>
+  </div>
+
+  <div class="page-transition page-transition--enter" id="pageEnter" aria-hidden="true">
+    <div class="page-transition__panel page-transition__panel--a"></div>
+    <div class="page-transition__panel page-transition__panel--b"></div>
+  </div>
+
+  <div class="page-transition" id="pageTransition" aria-hidden="true">
+    <div class="page-transition__panel page-transition__panel--a"></div>
+    <div class="page-transition__panel page-transition__panel--b"></div>
+    <p class="page-transition__word" id="transitionWord">CASE</p>
+  </div>
+
+  <div class="cursor" id="cursor" aria-hidden="true">
+    <span class="cursor__ring"></span>
+    <span class="cursor__dot"></span>
+  </div>
+
+  <header class="header">
+    <a class="header__brand" href="index.html" data-cursor="magnetic">AURA</a>
+    <nav class="header__nav" aria-label="Primary">
+      <a href="#work" data-cursor="link">Work</a>
+      <a href="#about" data-cursor="link">Studio</a>
+      <a href="#contact" data-cursor="link">Contact</a>
+    </nav>
+    <a class="header__mail" href="mailto:hello@aura.studio" data-cursor="link">hello@aura.studio</a>
+  </header>
+
+  <main id="main" class="main">
+    <section class="hero" id="top">
+      <div class="hero__bg" data-depth="0.15"></div>
+      <div class="hero__content">
+        <p class="hero__eyebrow" data-reveal="line">Branding - Identity - Motion</p>
+        <h1 class="hero__title">
+          <span class="hero__line" data-reveal="chars">We shape</span>
+          <span class="hero__line hero__line--accent" data-reveal="chars">perception</span>
+          <span class="hero__line" data-reveal="chars">through design.</span>
+        </h1>
+        <div class="hero__meta">
+          <p data-reveal="fade">Independent studio crafting cinematic brand systems for teams who refuse to blend in.</p>
+          <a class="hero__cta" href="#work" data-cursor="link">
+            <span>Explore work</span>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17L17 7M17 7H9M17 7V15" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="hero__visuals" aria-hidden="true">
+        <figure class="hero__frame hero__frame--left" data-tilt>
+          <div class="hero__media" data-parallax="0.35">
+            <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=900&amp;q=80" alt="" loading="eager" />
+          </div>
+        </figure>
+        <figure class="hero__frame hero__frame--center" data-tilt>
+          <div class="hero__media" data-parallax="0.18">
+            <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=900&amp;q=80" alt="" loading="eager" />
+          </div>
+        </figure>
+        <figure class="hero__frame hero__frame--right" data-tilt>
+          <div class="hero__media" data-parallax="0.42">
+            <img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?w=900&amp;q=80" alt="" loading="eager" />
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <section class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>Visual systems</span><span>Motion language</span><span>Editorial identity</span><span>Brand worlds</span>
+        <span>Visual systems</span><span>Motion language</span><span>Editorial identity</span><span>Brand worlds</span>
+      </div>
+    </section>
+
+    <section class="work" id="work">
+      <div class="work__intro">
+        <p class="work__label" data-reveal="line">Selected identities</p>
+        <h2 class="work__headline" data-reveal="line">Work that feels<br /><em>alive</em> in motion.</h2>
+      </div>
+
+      <article class="project project--a" data-project>
+        <a class="project__link" href="../project/projeto.html" data-page-link data-cursor="view" data-title="NOVA">
+          <div class="project__visual">
+            <div class="project__parallax" data-parallax-scroll>
+              <img src="https://images.unsplash.com/photo-1634017839464-5c339ebe3cb4?w=1600&amp;q=85" alt="NOVA brand" />
+            </div>
+            <div class="project__overlay">
+              <span class="project__view">View case</span>
+            </div>
+          </div>
+          <div class="project__info">
+            <span class="project__index">01</span>
+            <div>
+              <h3 class="project__name">NOVA</h3>
+              <p class="project__tag">Fintech - 2025</p>
+            </div>
+            <p class="project__desc">A luminous identity built on precision grids and soft depth, scaled across product and space.</p>
+          </div>
+        </a>
+      </article>
+
+      <article class="project project--b" data-project>
+        <a class="project__link" href="../project/projeto.html" data-page-link data-cursor="view" data-title="ORBIT">
+          <div class="project__visual">
+            <div class="project__parallax" data-parallax-scroll>
+              <img src="https://images.unsplash.com/photo-1558591710-4b4a1ae0f04d?w=1600&amp;q=85" alt="ORBIT brand" />
+            </div>
+            <div class="project__overlay">
+              <span class="project__view">View case</span>
+            </div>
+          </div>
+          <div class="project__info">
+            <span class="project__index">02</span>
+            <div>
+              <h3 class="project__name">ORBIT</h3>
+              <p class="project__tag">Culture - 2024</p>
+            </div>
+            <p class="project__desc">Editorial rhythm, cinematic pacing, and a typographic system that breathes with the content.</p>
+          </div>
+        </a>
+      </article>
+
+      <article class="project project--c" data-project>
+        <a class="project__link" href="../project/projeto.html" data-page-link data-cursor="view" data-title="VELUM">
+          <div class="project__visual">
+            <div class="project__parallax" data-parallax-scroll>
+              <img src="https://images.unsplash.com/photo-1557682250-33bd709cbe85?w=1600&amp;q=85" alt="VELUM brand" />
+            </div>
+            <div class="project__overlay">
+              <span class="project__view">View case</span>
+            </div>
+          </div>
+          <div class="project__info">
+            <span class="project__index">03</span>
+            <div>
+              <h3 class="project__name">VELUM</h3>
+              <p class="project__tag">Wellness - 2024</p>
+            </div>
+            <p class="project__desc">Soft gradients, tactile print, and a color story tuned for calm focus and premium trust.</p>
+          </div>
+        </a>
+      </article>
+    </section>
+
+    <section class="about" id="about">
+      <div class="about__grid">
+        <div class="about__sticky">
+          <p class="about__label" data-reveal="line">Studio</p>
+          <h2 class="about__title" data-reveal="line">We design <em>systems</em>,<br />not decorations.</h2>
+        </div>
+        <div class="about__copy">
+          <p data-reveal="block">Strategy-led craft. Motion-native thinking. Every deliverable is a chapter: logo, type, color, and interface move as one.</p>
+          <ul class="about__stats">
+            <li data-reveal="fade"><strong>12</strong><span>Years</span></li>
+            <li data-reveal="fade"><strong>40+</strong><span>Identities</span></li>
+            <li data-reveal="fade"><strong>97%</strong><span>Retention</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer" id="contact">
+      <div class="footer__top">
+        <p class="footer__eyebrow" data-reveal="line">Let's build something iconic</p>
+        <a class="footer__cta" href="mailto:hello@aura.studio" data-cursor="link">hello@aura.studio</a>
+      </div>
+      <div class="footer__bottom">
+        <span>© AURA Studio</span>
+        <span>Global - Remote</span>
+      </div>
+    </footer>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script src="Javascript/HOMEMODELO 1.js"></script>
+</body>
+</html>
